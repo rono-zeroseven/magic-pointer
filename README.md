@@ -3,7 +3,7 @@
 Shake your mouse, select anything on screen, and ask Gemini, ChatGPT or Claude
 about it. Magic Pointer brings the Googlebook-style AI pointer to Windows.
 
-[GitHub](https://github.com/rono-zeroseven) · Discord: **rono007**
+[GitHub](https://github.com/rono-zeroseven)
 
 **[Install with Windhawk](https://windhawk.net/mods/magic-pointer)**
 
@@ -92,4 +92,4 @@ the problem. Include screenshots when useful and remove private content.
 
 ## License
 
-[MIT](LICENSE) · [Rono](https://github.com/rono-zeroseven)
+[GPL-3.0](LICENSE) · [Rono](https://github.com/rono-zeroseven)
